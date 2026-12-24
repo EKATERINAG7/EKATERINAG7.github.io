@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ru" data-lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta name="description" content="Екатерина Гроцкая · Head of IT · Head of Delivery · TeamLead · Project Manager">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Екатерина Гроцкая · Head of IT">
+<meta property="og:description" content="Head of Delivery · TeamLead · Project Manager. 6+ лет в ИТ, команда 25+ человек.">
+<meta property="og:url" content="https://ekaterinag7.github.io/">
+<meta property="og:image" content="https://ekaterinag7.github.io/og.jpg">
+<link rel="canonical" href="https://ekaterinag7.github.io/">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<title>Екатерина Гроцкая · сайт</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#03061a;--deep:#0a1440;--ink:#eef2ff;--soft:#b6c2e6;--mute:#8592bd;--acc:#f2c879;--accInk:#2a1c02;--neu:rgba(220,230,255,.28);--line:rgba(160,185,255,.16);--card:rgba(12,22,64,.55)}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Onest,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+#sky{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.neb{position:fixed;inset:0;z-index:0;pointer-events:none;background:
+radial-gradient(60vw 40vw at 85% 10%,rgba(40,90,200,.28),transparent 70%),
+radial-gradient(50vw 35vw at 10% 60%,rgba(20,140,190,.16),transparent 70%),
+radial-gradient(70vw 30vw at 50% 105%,rgba(60,70,180,.22),transparent 70%)}
+main,header,footer{position:relative;z-index:1}
+a{color:var(--acc)}
+.w{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+header{position:sticky;top:0;z-index:5;background:rgba(3,6,26,.78);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;gap:18px;min-height:60px}
+nav .logo{font-weight:800;color:var(--acc);text-shadow:0 0 14px rgba(242,200,121,.45);text-decoration:none;font-size:18px;flex:none}
+nav .scroll{display:flex;gap:18px;flex:1;white-space:nowrap}
+nav .scroll a{color:var(--soft);text-decoration:none;font-size:15px;padding:10px 0}
+nav .scroll a:hover{color:var(--ink)}
+.scroll{overflow-x:auto;scrollbar-width:none}.scroll a{flex:none}
+.lang{flex:none;display:flex;border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.lang button{font:inherit;font-size:14px;min-width:44px;min-height:40px;background:none;color:var(--soft);border:0;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--acc);color:var(--accInk);font-weight:700}
+button:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+[data-lang=ru] .en,[data-lang=en] .ru{display:none}span[data-t]{display:contents}
+.hero{max-width:820px;min-height:min(78vh,720px);display:flex;flex-direction:column;justify-content:center;padding-block:48px}
+.hero h1{font-size:clamp(36px,5.4vw,60px);line-height:1.05;margin:0 0 14px;font-weight:800;letter-spacing:-.01em}
+
+.meta{color:var(--soft);margin:0 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:26px;text-decoration:none;font-weight:700;font-size:16px}
+.b1{background:var(--acc);color:var(--accInk)}
+.b2{border:1px solid var(--neu);color:var(--ink)}
+
+.hrow{display:flex;align-items:center;gap:clamp(16px,3vw,28px);margin-bottom:14px}
+.ava{flex:none;width:clamp(92px,13vw,140px);aspect-ratio:1;border-radius:50%;overflow:hidden;border:2px solid var(--acc);box-shadow:0 0 34px rgba(242,200,121,.28)}
+.ava img{width:100%;height:100%;object-fit:cover;display:block}
+.hero h1{margin:0 0 6px}
+.main{display:inline-block;font-size:clamp(20px,2.6vw,28px);font-weight:700;margin:0;border-bottom:2px solid var(--acc);padding-bottom:2px}
+.alt{color:var(--mute);font-size:clamp(14px,1.6vw,16px);margin:6px 0 0}
+.badge{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;font-size:14px;color:var(--soft);border:1px solid var(--line);border-radius:16px;padding:5px 12px;margin:6px 0 16px}
+.badge i{width:8px;height:8px;border-radius:50%;background:#5fe39a;box-shadow:0 0 8px #5fe39a}
+@keyframes spin{to{transform:rotate(360deg) }}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.figs div{background:rgba(6,12,44,.85);padding:22px 20px}
+.figs b{display:block;font-size:clamp(32px,4vw,46px);line-height:1;color:var(--acc);font-weight:800;margin-bottom:8px}
+.figs span{color:var(--soft);font-size:15px}
+main{counter-reset:sec}
+section{counter-increment:sec;padding-block:clamp(56px,8vw,104px);background:linear-gradient(90deg,transparent,rgba(220,230,255,.22) 50%,transparent) top/100% 1px no-repeat}
+section h2{display:flex;align-items:baseline;gap:16px;margin-bottom:clamp(22px,3vw,34px)}
+section h2::before{content:counter(sec,decimal-leading-zero);flex:none;font-size:15px;font-weight:700;letter-spacing:.14em;color:var(--soft);padding:4px 10px;border:1px solid var(--neu);border-radius:12px;line-height:1.2;transform:translateY(-6px)}
+.sub{display:flex;align-items:center;gap:14px;margin:clamp(34px,5vw,52px) 0 16px;font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.sub::after{content:"";flex:1;height:1px;background:var(--line)}
+h2+.sub{margin-top:0}
+.about{max-width:78ch;border-left:2px solid var(--neu);padding-left:clamp(16px,2.5vw,26px)}
+.cgroup{border-left:2px solid var(--neu);padding-left:clamp(14px,2.5vw,26px);margin-bottom:26px}
+.cgroup .co{margin:0 0 12px;font-size:19px;color:var(--ink);font-weight:700}
+h2{font-size:clamp(30px,3.6vw,42px);line-height:1.08;margin:0 0 22px;font-weight:800}
+.lead{font-size:19px;color:var(--soft);max-width:68ch;margin:0 0 14px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+.path{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 18px;margin:0;position:relative;padding-top:8px}
+.path svg.cl{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.path div{position:relative;padding-top:26px;opacity:.6}
+.path div::before{content:"";position:absolute;left:0;top:0;width:9px;height:9px;border-radius:50%;background:#e4eaff;box-shadow:0 0 6px 2px rgba(200,215,255,.55),0 0 18px 4px rgba(160,185,255,.25)}
+.path div:nth-of-type(1){margin-top:42px}.path div:nth-of-type(2){margin-top:28px}.path div:nth-of-type(3){margin-top:14px}
+.path div:nth-of-type(2){opacity:.7}.path div:nth-of-type(3){opacity:.85}.path div:nth-of-type(4){opacity:1}
+.path div:nth-of-type(4)::before{width:14px;height:14px;left:-2.5px;top:-3px;background:#fff3d6;box-shadow:0 0 8px 3px rgba(242,200,121,.85),0 0 26px 8px rgba(242,200,121,.35)}
+@keyframes tw{50%{opacity:.6;transform:scale(.75)}}
+.path div:nth-of-type(4)::before{animation:tw 3.2s ease-in-out infinite}
+.fab{display:none}
+@media(max-width:860px){.fab{display:inline-flex;position:fixed;right:16px;bottom:16px;z-index:20;box-shadow:0 6px 22px rgba(0,0,0,.45);transition:opacity .25s,transform .25s}.fab.off{opacity:0;transform:translateY(14px);pointer-events:none}}
+.path b{display:block;font-size:15px;color:var(--acc)}.path span{font-size:15px}
+.job{border:1px solid var(--line);background:var(--card);border-radius:18px;padding:22px 24px;margin-bottom:14px}
+.job h3{margin:0 0 2px;font-size:20px;line-height:1.3}
+.job .when{color:var(--mute);font-size:15px;margin:0 0 12px}
+.job ul{margin:0;padding-left:20px}.job li{margin:4px 0}
+.job li b{color:var(--acc);font-weight:700}
+
+.tile{border:1px solid var(--line);background:var(--card);border-radius:18px;padding:22px 24px}
+.tile h3{margin:0 0 8px;font-size:20px}
+.tile p{margin:0;color:var(--soft)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:0}
+.tags span{border:1px solid var(--line);border-radius:16px;padding:4px 12px;font-size:14px;color:var(--soft)}
+.note{font-size:14px;color:var(--mute);margin-top:12px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.sk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}.sk .tile:last-child:nth-child(odd){grid-column:1/-1}
+.edu{list-style:none;margin:0;padding:0}
+.edu li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.edu li:last-child{border-bottom:0}
+.edu li b{color:var(--acc)}
+.contact{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:820px}
+.contact a{font-size:clamp(18px,2.2vw,22px);font-weight:700;text-decoration:none;word-break:break-word}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mute);font-size:14px}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);min-height:0;padding-top:24px}.two,.grid3,.sk{grid-template-columns:minmax(0,1fr)}.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.path{grid-template-columns:repeat(2,minmax(0,1fr))}.path{grid-template-columns:minmax(0,1fr);gap:18px;padding-top:0}.path div,.path div:nth-of-type(n){margin-top:0;padding:0 0 0 28px}.path div::before{top:6px}.path div:nth-of-type(4)::before{top:4px}.contact{grid-template-columns:minmax(0,1fr)}nav{gap:12px}.edu li{grid-template-columns:72px minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.path div::before{animation:none}.fab{transition:none}}</style>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<div class="neb" aria-hidden="true"></div>
+
+<header><nav class="w">
+<a class="logo" href="#top">G7</a>
+<div class="scroll">
+<a href="#about"><span data-t="Меню"></span></a>
+<a href="#work"><span data-t="Меню" data-i="1"></span></a>
+<a href="#extra"><span data-t="Меню" data-i="2"></span></a>
+<a href="#contact"><span data-t="Меню" data-i="3"></span></a>
+</div>
+<div class="lang" role="group" aria-label="Language">
+<button id="l-ru" aria-pressed="true">RU</button><button id="l-en" aria-pressed="false">EN</button>
+</div>
+</nav></header>
+
+<main id="top">
+<div class="w hero">
+<div class="hrow">
+<div class="ava"><img src="photo.jpg" alt="Екатерина Гроцкая" width="400" height="400"></div>
+<div>
+<h1><span data-t="Имя"></span></h1>
+<p class="main" data-t="Главная должность" data-one></p>
+<p class="alt" data-t="Должности" data-one></p>
+</div>
+</div>
+<p class="badge"><i></i><span data-t="Пометка о поиске"></span></p>
+<p class="meta"><span data-t="Коротко о себе"></span></p>
+<div class="btns">
+<a class="btn b1" href="https://t.me/Ekaterina_G7"><span data-t="Кнопка «Написать»"></span></a>
+<a class="btn b2" href="#work"><span data-t="Кнопка «Опыт»"></span></a>
+</div>
+</div>
+
+<div class="w"><div class="figs">
+<div><b data-t="Цифры: числа" data-one></b><span data-t="Цифры: подписи"></span></div>
+<div><b data-t="Цифры: числа" data-i="1" data-one></b><span data-t="Цифры: подписи" data-i="1"></span></div>
+<div><b data-t="Цифры: числа" data-i="2" data-one></b><span data-t="Цифры: подписи" data-i="2"></span></div>
+<div><b data-t="Цифры: числа" data-i="3" data-one></b><span data-t="Цифры: подписи" data-i="3"></span></div>
+</div></div>
+
+<section id="about"><div class="w">
+<h2><span data-t="Обо мне: заголовок"></span></h2>
+<div class="about">
+<p class="lead"><span data-t="Обо мне: абзацы"></span></p>
+<p class="lead"><span data-t="Обо мне: абзацы" data-i="1"></span></p>
+<p class="lead"><span data-t="Обо мне: абзацы" data-i="2"></span></p>
+</div>
+</div></section>
+
+<section id="work"><div class="w">
+<h2><span data-t="Опыт: заголовок"></span></h2>
+<div class="sub"><span data-t="Путь: заголовок"></span></div>
+<div class="path"><svg class="cl" aria-hidden="true"></svg>
+<div><b data-t="Путь: годы" data-one></b><span data-t="Путь: должности"></span></div>
+<div><b data-t="Путь: годы" data-i="1" data-one></b><span data-t="Путь: должности" data-i="1"></span></div>
+<div><b data-t="Путь: годы" data-i="2" data-one></b><span data-t="Путь: должности" data-i="2"></span></div>
+<div><b data-t="Путь: годы" data-i="3" data-one></b><span data-t="Путь: должности" data-i="3"></span></div>
+</div>
+<div class="sub"><span data-t="Места работы: заголовок"></span></div>
+<div id="jobs"></div>
+<div class="sub"><span data-t="Навыки: заголовок"></span></div>
+<div class="sk" id="skills"></div>
+<div class="sub"><span data-t="Образование: заголовок"></span></div>
+<ul class="edu" id="edu"></ul>
+<div class="sub"><span data-t="С ИИ: заголовок"></span></div>
+<div class="sk">
+<div class="tile"><h3><span data-t="С ИИ: плитки, названия"></span></h3><p><span data-t="С ИИ: плитки, тексты"></span></p></div>
+<div class="tile"><h3><span data-t="С ИИ: плитки, названия" data-i="1"></span></h3><p><span data-t="С ИИ: плитки, тексты" data-i="1"></span></p></div>
+</div>
+<div class="sub"><span data-t="Языки: заголовок"></span></div>
+<p class="lead"><span data-t="Языки"></span></p>
+</div></section>
+
+<section id="extra"><div class="w">
+<h2><span data-t="Дополнительно: заголовок"></span></h2>
+<div class="grid4">
+<div class="tile"><h3><span data-t="Дополнительно: плитки, названия"></span></h3><p><span data-t="Дополнительно: плитки, тексты"></span></p></div>
+<div class="tile"><h3><span data-t="Дополнительно: плитки, названия" data-i="1"></span></h3><p><span data-t="Дополнительно: плитки, тексты" data-i="1"></span></p></div>
+<div class="tile"><h3><span data-t="Дополнительно: плитки, названия" data-i="2"></span></h3><p><span data-t="Дополнительно: плитки, тексты" data-i="2"></span></p></div>
+<div class="tile"><h3><span data-t="Дополнительно: плитки, названия" data-i="3"></span></h3><p><span data-t="Дополнительно: плитки, тексты" data-i="3"></span></p></div>
+</div>
+</div></section>
+
+<section id="contact"><div class="w">
+<h2><span data-t="Контакты: заголовок"></span></h2>
+<div class="contact">
+<div class="tile"><p><span data-t="Контакты: подпись к Telegram"></span></p><a href="https://t.me/Ekaterina_G7">@Ekaterina_G7</a></div>
+<div class="tile"><p>Email</p><a href="mailto:grotskayae@gmail.com">grotskayae@gmail.com</a></div>
+</div>
+</div></section>
+</main>
+
+<footer><div class="w"><span data-t="Подвал"></span></div></footer>
+
+<a class="btn b1 fab off" href="https://t.me/Ekaterina_G7"><span data-t="Кнопка «Написать» внизу"></span></a>
+<script src="texts.js"></script>
+<script>
+{
+const T=(ru,en)=>`<span class="ru">${ru}</span><span class="en">${en}</span>`;
+const esc=x=>x.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
+const TX={};let cur=null;
+(window.TEXTS||'').split('\n').forEach(line=>{const l=line.trim();
+ if(l.startsWith('##')){let k=l.slice(2).trim();const p=k.indexOf(' (');if(p>0)k=k.slice(0,p);cur=TX[k]=[];return}
+ if(!cur||!l||l.startsWith('#'))return;
+ const m=l.match(/^(RU|EN|ОБЩЕЕ)\s*:\s*(.*)$/);if(!m)return;const v=esc(m[2]);
+ if(m[1]==='EN'){if(cur.length)cur[cur.length-1].en=v}else cur.push({ru:v,en:m[1]==='ОБЩЕЕ'?v:''})});
+const B=(it,one)=>!it?'':one?it.ru:T(it.ru,it.en||it.ru);
+document.querySelectorAll('[data-t]').forEach(el=>{const blk=TX[el.dataset.t];el.innerHTML=B(blk&&blk[+(el.dataset.i||0)],el.hasAttribute('data-one'))});
+const g=(k,i)=>(TX[k]||[])[i||0];
+let jh='',last='';for(let n=1;TX['Опыт '+n+': должность'];n++){const co=B(g('Опыт '+n+': компания'));if(co!==last){jh+=(last?'</div>':'')+`<div class="cgroup"><p class="co">${co}</p>`;last=co}
+ jh+=`<div class="job"><h3>${B(g('Опыт '+n+': должность'))}</h3><p class="when">${B(g('Опыт '+n+': даты'))}</p><ul>${(TX['Опыт '+n+': что сделала']||[]).map(x=>`<li>${B(x)}</li>`).join('')}</ul></div>`}
+document.getElementById('jobs').innerHTML=jh+(last?'</div>':'');
+let sh='';for(let n=1;TX['Навык '+n+': название'];n++)sh+=`<div class="tile"><h3>${B(g('Навык '+n+': название'))}</h3><p>${B(g('Навык '+n+': описание'))}</p></div>`;
+document.getElementById('skills').innerHTML=sh;
+let eh='';for(let n=1;TX['Курс '+n+': название'];n++)eh+=`<li><b>${B(g('Курс '+n+': годы'),1)}</b><span>${B(g('Курс '+n+': название'))}</span></li>`;
+document.getElementById('edu').innerHTML=eh;
+const root=document.documentElement,ru=document.getElementById('l-ru'),en=document.getElementById('l-en');
+const setLang=l=>{root.dataset.lang=l;root.lang=l;ru.setAttribute('aria-pressed',l==='ru');en.setAttribute('aria-pressed',l==='en');try{localStorage.setItem('lang',l)}catch(e){}};
+ru.addEventListener('click',()=>setLang('ru'));en.addEventListener('click',()=>setLang('en'));
+let saved='ru';try{saved=localStorage.getItem('lang')||'ru'}catch(e){}
+setLang(saved);
+const pth=document.querySelector('.path'),cl=pth.querySelector('svg.cl');
+const drawCl=()=>{const pr=pth.getBoundingClientRect(),pts=[...pth.querySelectorAll(':scope>div')].map(d=>{const r=d.getBoundingClientRect(),c=getComputedStyle(d,'::before'),w=parseFloat(c.width)/2;return[r.left-pr.left+parseFloat(c.left)+w,r.top-pr.top+parseFloat(c.top)+w]});
+ let h='';for(let i=1;i<pts.length;i++){const[a,b]=[pts[i-1],pts[i]],last=i===pts.length-1;h+=`<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${last?'rgba(242,200,121,.6)':'rgba(220,230,255,.3)'}" stroke-width="1.2"/>`}
+ cl.setAttribute('viewBox',`0 0 ${pr.width} ${pr.height}`);cl.innerHTML=h};
+drawCl();if(window.ResizeObserver)new ResizeObserver(drawCl).observe(pth);else addEventListener('resize',drawCl);
+ru.addEventListener('click',drawCl);en.addEventListener('click',drawCl);
+const fab=document.querySelector('.fab');
+if(window.IntersectionObserver){const vis=new Set();const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?vis.add(e.target):vis.delete(e.target));fab.classList.toggle('off',vis.size>0)});
+ io.observe(document.querySelector('.hero .btns'));io.observe(document.getElementById('contact'))}else fab.classList.remove('off');
+
+const cv=document.getElementById('sky'),cx=cv.getContext('2d');
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let W,H,stars=[];
+const size=()=>{const d=devicePixelRatio||1;W=innerWidth;H=innerHeight;cv.width=W*d;cv.height=H*d;cx.setTransform(d,0,0,d,0,0);
+const n=Math.round(W*H/2200);stars=Array.from({length:n},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()**3*1.4+.25,p:Math.random()*6.3,s:.4+Math.random()*1.6,c:Math.random()<.15?'200,220,255':Math.random()<.08?'255,225,200':'255,255,255',v:Math.random()*.12+.02}))};
+let comets=[],novae=[],nextC=1500,nextN=2500;
+const addComet=t=>{const fromLeft=Math.random()<.5,ang=(fromLeft?.18:Math.PI-.18)+(Math.random()-.5)*.5,sp=.35+Math.random()*.45;comets.push({x:fromLeft?-40:W+40,y:Math.random()*H*.7,vx:Math.cos(ang)*sp,vy:Math.abs(Math.sin(ang))*sp+.05,len:90+Math.random()*120,t0:t,life:3500+Math.random()*2500,c:Math.random()<.3?'200,220,255':'255,255,255'});nextC=t+2500+Math.random()*4500};
+const addNova=t=>{novae.push({x:40+Math.random()*(W-80),y:40+Math.random()*(H-80),t0:t,life:4200+Math.random()*1800,r:10+Math.random()*14,rot:Math.random()*6.3,c:Math.random()<.5?'255,214,160':'190,210,255'});nextN=t+3500+Math.random()*4500};
+const draw=t=>{cx.clearRect(0,0,W,H);
+for(const s of stars){const a=.3+.7*Math.abs(Math.sin(s.p+t*.0009*s.s));if(!still){s.x-=s.v;if(s.x<-2)s.x=W+2}
+cx.globalAlpha=a;cx.fillStyle=`rgb(${s.c})`;cx.beginPath();cx.arc(s.x,s.y,s.r,0,6.3);cx.fill();
+if(s.r>1.2){const g=cx.createRadialGradient(s.x,s.y,0,s.x,s.y,s.r*4);g.addColorStop(0,`rgba(${s.c},.35)`);g.addColorStop(1,`rgba(${s.c},0)`);cx.fillStyle=g;cx.beginPath();cx.arc(s.x,s.y,s.r*4,0,6.3);cx.fill()}}
+if(!still){
+ if(t>nextC)addComet(t);if(t>nextN)addNova(t);
+ // comets: bright head, long fading tail
+ comets=comets.filter(c=>{const k=(t-c.t0)/c.life;if(k>1)return false;const dt=t-c.t0,x=c.x+c.vx*dt,y=c.y+c.vy*dt,n=Math.hypot(c.vx,c.vy),tx=x-c.vx/n*c.len,ty=y-c.vy/n*c.len,f=Math.sin(Math.PI*Math.min(1,k*1.2));
+  const g=cx.createLinearGradient(x,y,tx,ty);g.addColorStop(0,`rgba(${c.c},${.9*f})`);g.addColorStop(.25,`rgba(160,200,255,${.35*f})`);g.addColorStop(1,'rgba(160,200,255,0)');
+  cx.globalAlpha=1;cx.strokeStyle=g;cx.lineWidth=1.6;cx.lineCap='round';cx.beginPath();cx.moveTo(x,y);cx.lineTo(tx,ty);cx.stroke();
+  const h=cx.createRadialGradient(x,y,0,x,y,7);h.addColorStop(0,`rgba(255,255,255,${f})`);h.addColorStop(1,'rgba(180,210,255,0)');cx.fillStyle=h;cx.beginPath();cx.arc(x,y,7,0,6.3);cx.fill();return true});
+ // supernovae: a star flares up fast, glows, then slowly fades
+ novae=novae.filter(v=>{const k=(t-v.t0)/v.life;if(k>1)return false;const f=k<.12?k/.12:Math.pow(1-(k-.12)/.88,1.6),R=v.r*(.6+.8*Math.min(1,k/.12));
+  const g=cx.createRadialGradient(v.x,v.y,0,v.x,v.y,R*2.4);g.addColorStop(0,`rgba(255,255,255,${f})`);g.addColorStop(.15,`rgba(${v.c},${.8*f})`);g.addColorStop(.5,`rgba(${v.c},${.18*f})`);g.addColorStop(1,`rgba(${v.c},0)`);
+  cx.globalAlpha=1;cx.fillStyle=g;cx.beginPath();cx.arc(v.x,v.y,R*2.4,0,6.3);cx.fill();
+  cx.strokeStyle=`rgba(255,240,215,${.55*f})`;cx.lineWidth=.8;for(let i=0;i<8;i++){const an=v.rot+i*Math.PI/4,l=R*(i%2?1.4:2.6);cx.beginPath();cx.moveTo(v.x,v.y);cx.lineTo(v.x+Math.cos(an)*l,v.y+Math.sin(an)*l);cx.stroke()}
+  return true});
+}
+cx.globalAlpha=1;if(!still)requestAnimationFrame(draw)};
+addEventListener('resize',()=>{size();if(still)draw(0)});size();draw(0);
+}
+</script>
+</body>
+</html>
