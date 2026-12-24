@@ -136,6 +136,11 @@ section h2{flex-direction:column;align-items:center;gap:12px;text-align:center}s
 .about{max-width:none;margin:0;text-align:left;background:rgba(24,38,96,.22);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border:1px solid rgba(190,210,255,.18);border-left:3px solid var(--acc);border-radius:18px;padding:26px 30px}
 .about .lead{max-width:none;margin:0 0 14px}.about .lead:last-child{margin-bottom:0}
 section h2{max-width:none}
+/* меньше линий и пустоты (24.12) */
+section{background:none;padding-block:clamp(36px,4.5vw,60px)}
+.sub{margin:clamp(26px,3.5vw,38px) 0 14px}.sub::before,.sub::after{display:none}
+.lead.tile{margin:0;max-width:none}
+.tile a,.lead a{color:var(--acc);text-decoration:underline;text-underline-offset:3px}
 @media(prefers-reduced-motion:reduce){.path div::before{animation:none}.fab{transition:none}}</style>
 </head>
 <body>
@@ -210,7 +215,7 @@ section h2{max-width:none}
 <div class="tile"><h3><span data-t="С ИИ: плитки, названия" data-i="1"></span></h3><p><span data-t="С ИИ: плитки, тексты" data-i="1"></span></p></div>
 </div>
 <div class="sub"><span data-t="Языки: заголовок"></span></div>
-<p class="lead"><span data-t="Языки"></span></p>
+<p class="lead tile"><span data-t="Языки"></span></p>
 </div></section>
 
 <section id="extra"><div class="w">
@@ -239,7 +244,7 @@ section h2{max-width:none}
 <script>
 {
 const T=(ru,en)=>`<span class="ru">${ru}</span><span class="en">${en}</span>`;
-const esc=x=>x.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
+const esc=x=>x.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/(^|[\s(])((?:https?:\/\/)?(?:t\.me|[\w-]+\.github\.io)\/?[\w\/-]*)/g,(m,a,u)=>a+'<a href="'+(u.startsWith('http')?u:'https://'+u)+'" target="_blank" rel="noopener">'+u+'</a>');
 const TX={};let cur=null;
 (window.TEXTS||'').split('\n').forEach(line=>{const l=line.trim();
  if(l.startsWith('##')){let k=l.slice(2).trim();const p=k.indexOf(' (');if(p>0)k=k.slice(0,p);cur=TX[k]=[];return}
