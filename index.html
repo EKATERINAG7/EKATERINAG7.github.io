@@ -112,6 +112,17 @@ h2{font-size:clamp(30px,3.6vw,42px);line-height:1.08;margin:0 0 22px;font-weight
 footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mute);font-size:14px}
 @media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);min-height:0;padding-top:24px}.two,.grid3,.sk{grid-template-columns:minmax(0,1fr)}.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.path{grid-template-columns:repeat(2,minmax(0,1fr))}.path{grid-template-columns:minmax(0,1fr);gap:18px;padding-top:0}.path div,.path div:nth-of-type(n){margin-top:0;padding:0 0 0 28px}.path div::before{top:6px}.path div:nth-of-type(4)::before{top:4px}.contact{grid-template-columns:minmax(0,1fr)}nav{gap:12px}.edu li{grid-template-columns:72px minmax(0,1fr)}}
+/* центр: одна ось для всей страницы (24.12) */
+.hero{margin-inline:auto;align-items:center;text-align:center}
+.hrow{flex-direction:column;justify-content:center}
+.badge{align-self:center}
+.btns{justify-content:center}
+.figs div{text-align:center}
+section h2{justify-content:center;text-align:center}
+.sub{justify-content:center}.sub::before{content:"";flex:1;height:1px;background:var(--line)}
+.about{max-width:72ch;margin-inline:auto;border-left:none;padding-left:0;text-align:center}
+.lead{margin-inline:auto}
+.contact{margin-inline:auto}
 @media(prefers-reduced-motion:reduce){.path div::before{animation:none}.fab{transition:none}}</style>
 </head>
 <body>
