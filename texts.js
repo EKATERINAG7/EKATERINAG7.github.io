@@ -32,8 +32,8 @@ RU: Открыта к предложениям
 EN: Open to new opportunities
 
 ## Коротко о себе
-RU: 6+ лет в ИТ, от 1-й линии поддержки до руководителя направления в МТС. Сейчас в Ереване, ищу роль руководителя в ИТ: удалённо или гибрид в Ереване, готова к командировкам.
-EN: 6+ years in IT, from 1st-line support to Head of Division at MTS. Now based in Yerevan, Armenia, looking for an IT management role: remote or hybrid in Yerevan, open to business travel.
+RU: 6+ лет в ИТ, от 1-й линии поддержки до руководителя направления в МТС. Ищу роль руководителя в ИТ: удалённо или гибрид, готова к командировкам.
+EN: 6+ years in IT, from 1st-line support to TeamLead at MTS. Looking for an IT management role: remote or hybrid, open to business travel.
 
 ## Кнопка «Написать»
 RU: Написать в Telegram
@@ -70,7 +70,7 @@ EN: People and processes that deliver
 ## Обо мне: абзацы
 RU: Мне ближе всего люди и процессы: собираю новые команды, налаживаю взаимодействие в существующих, выращиваю руководителей.
 EN: I am most drawn to people and processes: I build new teams, improve collaboration in existing ones and grow managers.
-RU: В МТС выстраивала Delivery и инцидент-менеджмент, вела бэклог, бюджет и договоры с подрядчиками. Отвечала и за техническую часть: архитектурные решения, закупку серверов, согласования с ИБ.
+RU: В МТС выстраиваю Delivery и инцидент-менеджмент, веду бэклог, бюджет и договоры с подрядчиками. Отвечаю и за техническую часть: архитектурные решения, закупку серверов, согласования с ИБ.
 EN: At MTS I built Delivery and incident management and owned the backlog, the budget and contractor agreements. I also owned the technical side: architecture decisions, server procurement and Information Security approvals.
 RU: За 15 месяцев прошла путь от 1-й линии поддержки до руководителя отдела.
 EN: I went from 1st-line support to Head of Department in 15 months.
@@ -87,7 +87,7 @@ EN: Career path
 ОБЩЕЕ: 2020
 ОБЩЕЕ: 2021
 ОБЩЕЕ: 2022
-ОБЩЕЕ: 2023–2026
+ОБЩЕЕ: 2023–now
 
 ## Путь: должности
 RU: Поддержка, 1-я линия
@@ -97,7 +97,7 @@ EN: Systems Analyst
 RU: Руководитель отдела
 EN: Head of Department
 RU: Руководитель направления
-EN: Head of Division
+EN: TeamLead
 
 ## Дополнительно: заголовок
 RU: Сообщество и инициативы
@@ -116,8 +116,8 @@ EN: AI assistant
 ## Дополнительно: плитки, тексты
 RU: «Гроцкая | За кулисами жизни и достижений» · t.me/proleading
 EN: “Grotskaya | Behind the Scenes of Life and Achievements” · t.me/proleading
-RU: Провожу лекции и митапы (в университетах, от компании).
-EN: I give lectures and host meetups (at universities and on behalf of my company).
+RU: Провожу митапы (в университетах, от компании, для внешней аудитории).
+EN: I give host meetups (at universities and on behalf of my company).
 RU: Люблю организовывать мероприятия: семейные, корпоративные, конференции.
 EN: I love organizing events: family, corporate and conferences.
 RU: Внедряю ИИ (Claude Pro) в ежедневную рутину.
@@ -128,8 +128,8 @@ RU: Самостоятельное обучение и с ИИ
 EN: Self-study and learning with AI
 
 ## С ИИ: плитки, названия
-RU: Вайбкодинг и основы DevOps
-EN: Vibe coding and DevOps basics
+RU: Вайбкодинг и DevOps
+EN: Vibe coding and DevOps
 RU: Английский
 EN: English
 
@@ -168,8 +168,8 @@ RU: Telegram, лучший способ связи
 EN: Telegram, preferred
 
 ## Подвал
-RU: Екатерина Гроцкая · Ереван · 2026
-EN: Ekaterina Grotskaya · Yerevan · 2026
+RU: Екатерина Гроцкая
+EN: Ekaterina Grotskaya
 
 # ===== ОПЫТ: каждое место — свой номер, от нового к старому =====
 ## Опыт 1: компания
@@ -179,8 +179,8 @@ EN: MTS / MWS (MTS Web Services)
 RU: Руководитель направления (тимлид видеонаблюдения B2B)
 EN: Head of Division (Team Lead, B2B Video Surveillance)
 ## Опыт 1: даты
-RU: Сентябрь 2025 — ноябрь 2026
-EN: September 2025 — November 2026
+RU: Сентябрь 2025 — наст.время
+EN: September 2025 — now
 ## Опыт 1: что сделала (каждый пункт — пара RU и EN)
 RU: Выстроила инцидент-менеджмент с нуля: **99%** инцидентов обнаруживались и решались до обращения клиентов, по итогам — постмортемы.
 EN: Built incident management from scratch: **99%** of incidents were detected and resolved before clients reported them, followed by post-mortems.
@@ -288,8 +288,8 @@ EN: Jira (task tracking, board setup), Confluence, Naumen, Draw.io, Miro, Claude
 RU: Технический контекст на уровне руководителя
 EN: Technical context at a management level
 ## Навык 5: описание
-RU: Рассматривала архитектурные решения, привлекала инженеров для настройки, закупала серверы и согласовывала решения с ИБ. Понимаю, как устроены: ЦОД, серверы и СХД, виртуализация, облака (MWS Cloud), бэкапы и DR, Docker / Kubernetes, Git, API и интеграции, микросервисы, брокеры сообщений, мониторинг (Zabbix, Grafana).
-EN: Reviewed architecture decisions, brought in engineers for setup, procured servers and got solutions approved by Information Security. I understand how these work: data centers, servers and storage, virtualization, cloud (MWS Cloud), backups and DR, Docker / Kubernetes, Git, APIs and integrations, microservices, message brokers, monitoring (Zabbix, Grafana).
+RU: Рассматривала архитектурные решения, привлекала инженеров для настройки, закупала серверы и согласовывала решения с ИБ. 
+EN: Reviewed architecture decisions, brought in engineers for setup, procured servers and got solutions approved by Information Security. 
 
 # ===== ОБРАЗОВАНИЕ И КУРСЫ =====
 ## Курс 1: годы
